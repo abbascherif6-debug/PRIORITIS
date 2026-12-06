@@ -1,0 +1,178 @@
+<resources>
+    <string name="app_name">PRIORITIS</string>
+    <string name="app_tagline">Smart Tasks &amp; Priority Alerts</string>
+
+    <!-- Navigation -->
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_setup">Settings</string>
+    <string name="fab_new_task">New Task</string>
+
+    <!-- Hero & Filters -->
+    <string name="metric_active">Active</string>
+    <string name="metric_high_crit">High / Crit</string>
+    <string name="metric_done">Done</string>
+    <string name="sort_soonest">Soonest</string>
+    <string name="sort_importance">Importance</string>
+    <string name="search_placeholder">Search tasks or comments…</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_today">Today</string>
+    <string name="filter_upcoming">Upcoming</string>
+    <string name="filter_done">Done</string>
+
+    <!-- Importance Levels -->
+    <string name="importance_low">Low</string>
+    <string name="importance_medium">Medium</string>
+    <string name="importance_high">High</string>
+    <string name="importance_critical">Critical</string>
+    <string name="importance_low_short">Low</string>
+    <string name="importance_medium_short">Med</string>
+    <string name="importance_high_short">High</string>
+    <string name="importance_critical_short">Urgent</string>
+
+    <!-- Repeat Rules -->
+    <string name="repeat_none">One-time</string>
+    <string name="repeat_daily">Daily</string>
+    <string name="repeat_weekly">Weekly</string>
+
+    <!-- Schedule Labels -->
+    <string name="schedule_today">Today</string>
+    <string name="schedule_tomorrow">Tomorrow</string>
+    <string name="schedule_overdue">Overdue</string>
+    <string name="preset_1m">+1m</string>
+    <string name="preset_15m">+15m</string>
+    <string name="preset_1h">+1h</string>
+    <string name="preset_tmrw_9">Tmrw 9h</string>
+
+    <!-- Empty States -->
+    <string name="empty_tasks_title">Your schedule is clear</string>
+    <string name="empty_tasks_subtitle">Tap New Task to create a prioritized reminder with notes, vibration, ringtone, flashlight, or WhatsApp alerts.</string>
+    <string name="empty_filtered_title">No matching tasks</string>
+    <string name="empty_filtered_subtitle">Try adjusting your filters or create a new task with custom alerts.</string>
+
+    <!-- Permissions Banner -->
+    <string name="perm_enable_notifications">Enable Notifications</string>
+    <string name="perm_notifications_desc">Required so reminders ring, vibrate, and flash on time.</string>
+    <string name="perm_allow_exact_alarms">Allow Exact Alarms</string>
+    <string name="perm_exact_alarms_desc">Ensures alarms fire on the exact minute while your phone sleeps.</string>
+    <string name="action_allow">Allow</string>
+
+    <!-- Task Editor -->
+    <string name="editor_new_title">Create Reminder</string>
+    <string name="editor_edit_title">Edit Reminder</string>
+    <string name="field_task_title">Task Title</string>
+    <string name="field_task_title_placeholder">e.g. Take medication, Submit report…</string>
+    <string name="error_title_required">Please enter a task title</string>
+    <string name="field_comment">Comment &amp; Notes</string>
+    <string name="field_comment_placeholder">Add details, links, or checklist notes…</string>
+    <string name="section_importance">Importance Level</string>
+    <string name="section_schedule">Schedule Time</string>
+    <string name="field_date">Date</string>
+    <string name="field_time">Time</string>
+    <string name="dialog_select_time">Select Reminder Time</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_set_time">Set Time</string>
+    <string name="section_repeat">Repeat</string>
+    <string name="section_notifications">Alert Channels</string>
+    <string name="default_ringtone_label">Default Alarm</string>
+    <string name="custom_ringtone_label">Custom Sound</string>
+    <string name="sound_prefix">Sound: %1$s</string>
+
+    <!-- Alert Channels -->
+    <string name="alert_vibration">Vibration</string>
+    <string name="alert_vibration_short">Vibrate</string>
+    <string name="alert_vibration_desc">Tactile haptic pattern scaled by importance</string>
+    <string name="alert_ringtone">Ringtone</string>
+    <string name="alert_ringtone_desc">Play chosen alarm or notification sound</string>
+    <string name="alert_flashlight">Flashlight</string>
+    <string name="alert_flashlight_short">Flash</string>
+    <string name="alert_flashlight_desc">Pulse camera LED flash when alarm fires</string>
+    <string name="alert_flashlight_missing">LED flash hardware not detected on this device</string>
+    <string name="alert_whatsapp">WhatsApp</string>
+    <string name="alert_whatsapp_desc">1-tap pre-filled reminder message on WhatsApp</string>
+    <string name="whatsapp_phone_label">WhatsApp Phone (Optional)</string>
+    <string name="whatsapp_phone_placeholder">+33 6 12 34 56 78 (leave blank to pick chat)</string>
+    <string name="whatsapp_helper_note">When the alarm triggers, your notification and alert screen provide a 1-tap button to open WhatsApp with the task &amp; comment pre-filled.</string>
+
+    <!-- Actions & Feedback -->
+    <string name="action_save">Save Reminder</string>
+    <string name="action_update">Update Reminder</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_test">Test</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_stop_alert">Dismiss Alert</string>
+    <string name="action_snooze_10">Snooze 10 min</string>
+    <string name="action_mark_done">Mark Complete</string>
+    <string name="action_open_whatsapp">Send via WhatsApp</string>
+    <string name="action_pick_ringtone">Choose Sound</string>
+    <string name="action_test_alert">Test Alert</string>
+    <string name="snackbar_reminder_scheduled">Reminder scheduled</string>
+    <string name="snackbar_task_deleted">Deleted \"%1$s\"</string>
+    <string name="snackbar_enable_notifications">Enable Notifications in Settings to receive reminders</string>
+
+    <!-- Alert Overlay & Notifications -->
+    <string name="alert_priority_banner">%1$s PRIORITY REMINDER</string>
+    <string name="notification_tap_to_open">Tap to open reminder alert</string>
+    <string name="notification_importance_prefix">Importance: %1$s</string>
+    <string name="channel_alerts_name">PRIORITIS Reminders</string>
+    <string name="channel_alerts_desc">High-priority task reminders with vibration, sound, flashlight, and WhatsApp actions</string>
+    <string name="whatsapp_msg_header">[PRIORITIS Reminder - %1$s]</string>
+    <string name="whatsapp_msg_task">Task: %1$s</string>
+    <string name="whatsapp_msg_scheduled">Scheduled: %1$s</string>
+    <string name="whatsapp_msg_note">Note: %1$s</string>
+    <string name="whatsapp_chooser_title">Send reminder via WhatsApp</string>
+
+    <!-- Language & Device Setup Screen -->
+    <string name="setup_header_title">PRIORITIS Settings</string>
+    <string name="setup_header_subtitle">Switch language, verify permissions, and test alerts on your phone.</string>
+    <string name="section_language">App Language</string>
+    <string name="language_system">System</string>
+    <string name="language_english">English</string>
+    <string name="language_french">Français</string>
+    <string name="language_subtitle">Switch instantly between English and French</string>
+    <string name="section_permissions">System Permissions</string>
+    <string name="perm_notif_title">Notifications</string>
+    <string name="perm_notif_ready">Allowed — alarms &amp; actions can appear</string>
+    <string name="perm_notif_needed">Required for Android 13+ reminder alerts</string>
+    <string name="perm_exact_title">Exact Alarms</string>
+    <string name="perm_exact_ready">Allowed — triggers precisely on schedule</string>
+    <string name="perm_exact_needed">Recommended for reliable background alarms</string>
+    <string name="perm_battery_title">Background Battery</string>
+    <string name="perm_battery_ready">Unrestricted — ideal for local sideloaded alarms</string>
+    <string name="perm_battery_tip">Tip: Set Battery to Unrestricted in App Info for strict devices</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_enable">Enable</string>
+    <string name="action_app_info">App Info</string>
+    <string name="section_hw_tests">Hardware &amp; Channel Tests</string>
+    <string name="hw_flashing">Flashing…</string>
+    <string name="hw_full_alarm">Full Alarm</string>
+    <string name="hw_wa_share">WA Share</string>
+    <string name="hw_resync_alarms">Re-sync All Local Alarms</string>
+    <string name="msg_vibration_tested">Vibration pattern tested</string>
+    <string name="msg_no_flashlight">No camera flash LED found on this device</string>
+    <string name="msg_flashlight_tested">Flashlight LED pulsed 3 times</string>
+    <string name="msg_whatsapp_error">Could not open WhatsApp</string>
+    <string name="msg_alarms_resynced">All pending reminders re-synced with AlarmManager</string>
+    <string name="test_alarm_title">Test PRIORITIS Alarm</string>
+    <string name="test_alarm_comment">Testing ringtone, vibration, flashlight, and WhatsApp alert.</string>
+    <string name="test_wa_title">Test Reminder</string>
+    <string name="test_wa_comment">Sent locally from PRIORITIS</string>
+    <string name="sideload_guide_title">Local Phone Install Checklist (No Play Store)</string>
+    <string name="sideload_guide_body">1. Export the APK and copy it to your phone via USB or Files.\n2. Tap the APK and allow \"Install unknown apps\" for your file manager.\n3. Open PRIORITIS and allow Notifications &amp; Exact Alarms above.\n4. All tasks stay 100% local and alarms automatically restore after reboot.</string>
+    <string name="device_status_line">Android API %1$d • Flash LED: %2$s • WhatsApp: %3$s</string>
+    <string name="status_detected">Detected</string>
+    <string name="status_unavailable">Unavailable</string>
+    <string name="status_installed">Installed</string>
+    <string name="status_not_detected">Not detected</string>
+
+    <!-- Accessibility -->
+    <string name="cd_logo">PRIORITIS Logo</string>
+    <string name="cd_switch_language">Switch language</string>
+    <string name="cd_sort">Toggle task sort order</string>
+    <string name="cd_search">Search tasks</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_delete">Delete reminder</string>
+    <string name="cd_empty_illustration">Clean desk and alarm bell illustration</string>
+</resources>

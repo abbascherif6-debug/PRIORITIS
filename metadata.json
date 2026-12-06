@@ -1,0 +1,6 @@
+{
+  "name": "PRIORITIS",
+  "description": "Local Android task and reminder manager in English and French with importance levels, notes, and custom vibration, ringtone, flashlight, and WhatsApp alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
